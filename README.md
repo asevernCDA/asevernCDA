@@ -10,7 +10,7 @@ Every repository runs on invented data, made by a script inside the repository, 
 
 | Repository | What it shows |
 |---|---|
-| [warehouse-load-checks](https://github.com/asevernCDA/warehouse-load-checks) | Four business systems (accounting, CRM, ads, payroll) loaded into Postgres. Every load passes or fails on stated checks, rejected rows are kept for review instead of dropped, and dbt models, tests and docs sit on top. |
+| [warehouse-load-checks](https://github.com/asevernCDA/warehouse-load-checks) | Two months of daily exports from four systems (CRM, accounting, ad platforms, call tracking) loaded into Postgres. Every load passes or fails on stated checks, rejected rows are kept for review instead of dropped, and dbt models, tests and docs sit on top. |
 
 ### How I build
 
