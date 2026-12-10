@@ -6,11 +6,12 @@ I run Capitol Data Analytics, a small data and AI firm based in Iowa. M.S. in St
 
 ### What's here
 
-Every repository runs on invented data, made by a script inside the repository, so you can run the whole thing on your own machine and see exactly what it does.
+Every repository runs on invented data that comes with it, so you can run the whole thing on your own machine and see exactly what it does.
 
 | Repository | What it shows |
 |---|---|
 | [warehouse-load-checks](https://github.com/asevernCDA/warehouse-load-checks) | Two months of daily exports from four systems (CRM, accounting, ad platforms, call tracking) loaded into Postgres. Every load passes or fails on stated checks, rejected rows are kept for review instead of dropped, and dbt models, tests and docs sit on top. |
+| [quickbooks-invoice-agent](https://github.com/asevernCDA/quickbooks-invoice-agent) | A Claude agent that drafts QuickBooks invoices from job tickets. Code checks every draft, a person approves, and each invoice is read back after posting. |
 
 ### How I build
 
