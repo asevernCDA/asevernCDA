@@ -1,0 +1,25 @@
+## August Severn
+
+I build the data systems that operating businesses run on: one database the whole team can trust, the dashboards on top of it, and AI automations that do real work with a person approving anything that touches money or customers.
+
+I run Capitol Data Analytics, a small data and AI firm based in Iowa. M.S. in Statistics from Texas A&M.
+
+### What's here
+
+Every repository runs on invented data, made by a script inside the repository, so you can run the whole thing on your own machine and see exactly what it does.
+
+| Repository | What it shows |
+|---|---|
+| [warehouse-load-checks](https://github.com/asevernCDA/warehouse-load-checks) | Four business systems (accounting, CRM, ads, payroll) loaded into Postgres. Every load passes or fails on stated checks, rejected rows are kept for review instead of dropped, and dbt models, tests and docs sit on top. |
+
+### How I build
+
+**Checks before dashboards.** Every load is tested against its source before anyone uses the numbers, and a failed check stops the load instead of passing bad rows along.
+
+**Handed over, not held hostage.** One command to set up, written documentation, and tests that run on every change, so your own team can run it without me.
+
+**AI with a person in the loop.** Agent writes are checked in code, anything touching money or customers waits for approval, and every action is logged.
+
+### Tools
+
+SQL · Python · R · PostgreSQL · dbt · Supabase · BigQuery · Snowflake · Azure · AWS · Power BI · Tableau · Looker Studio · GA4 · Google Tag Manager · HubSpot and QuickBooks Online APIs · Claude API · Claude Code · OpenAI API
